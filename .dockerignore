@@ -1,0 +1,63 @@
+# Version control & CI
+.git
+.gitignore
+.github
+.pre-commit-config.yaml
+
+# Secrets & local env (containers receive config via environment variables)
+.env
+.env.*
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+*.tfvars
+
+# Python / Django environments & caches
+.venv
+**/.venv
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+**/.pytest_cache
+.ruff_cache
+**/.ruff_cache
+.mypy_cache
+**/.mypy_cache
+coverage
+htmlcov
+.coverage
+staticfiles
+media
+celerybeat-schedule*
+
+# Node & frontend (not needed for Python backend image)
+node_modules
+**/node_modules
+dist
+.vite
+apps
+frontend
+
+# Non-runtime directories & files
+docs
+!docs/openapi/schemas/experiment-types
+infra
+loadtest
+scripts
+backend/apps/*/tests
+backend/conftest.py
+backend/README.md
+backend/CLAUDE.md
+
+# Large assets, logs & editor files
+*.blend
+*.blend1
+assets-src
+*.mov
+*.mp4
+*.log
+.claude
+.DS_Store
+.idea
+.vscode
