@@ -20,7 +20,7 @@
 | `golden_bell.js` | `/ws/golden-bell/{id}/` 동시 접속 → 문제마다 동시 답안 제출 |
 | `ta.js` | 조교 SSE 질문 (예산·분당 제한·의미 캐시 동작 확인, 소량) |
 
-- 인증: `/api/v1/auth/test-token` (테스트 환경 전용). 발표·운영 환경에서의 부하 테스트 인증은 [`docs/handoff-checklist.md`](../handoff-checklist.md) 미정 항목에서 결정한다.
+- 인증: `/api/v1/auth/test-token` (테스트 환경 전용). 발표·운영 환경에서의 부하 테스트 인증은 [`docs/handoff-checklist.md`](https://github.com/ho0829-ui/pjt-fin/blob/main/docs/handoff-checklist.md) 미정 항목에서 결정한다.
 - 대규모 WebSocket 부하는 노트북 한 대로 만들기 어려우므로 EC2 부하 생성기에서 실행한다.
 - 기록: 개선 전/후 수치와 그래프 스크린샷을 `docs/perf/`에 저장해 발표 자료·README에 활용한다.
 

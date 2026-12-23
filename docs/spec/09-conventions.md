@@ -1,6 +1,6 @@
 # 09. 코드·협업 규칙 (v2)
 
-> 에이전트 공용 규칙의 원천은 루트 [`AGENTS.md`](../../AGENTS.md)다. 이 문서는 스택별 코드·협업 규칙을 정리한다.
+> 에이전트 공용 규칙의 원천은 루트 [`AGENTS.md`](https://github.com/ho0829-ui/pjt-fin/blob/main/AGENTS.md)다. 이 문서는 스택별 코드·협업 규칙을 정리한다.
 
 ## Python (`backend/`, `ai-proxy/`)
 - **버전·도구**: Python 3.11, `uv`(`pyproject.toml`·`uv.lock`), `ruff`(lint + format), `pytest-django`.
