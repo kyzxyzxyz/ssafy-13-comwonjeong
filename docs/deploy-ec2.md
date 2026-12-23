@@ -275,7 +275,7 @@ print(ev.id, ev.scheduled_at)"
 
 **발표도 관리자 계정으로 하면** 조교 하루 질문 수와 전체 예산에 걸리지 않는다(1분에 10번 제한은 그대로다). 일반 계정은 하루 30번이다.
 
-서버가 인터넷에 열려 있으므로 비밀번호는 다른 곳에서 쓰지 않는 긴 것으로 한다. 과제·복습 미리 만들기는 [`demo-scenario.md`](https://github.com/ho0829-ui/pjt-fin/blob/main/docs/demo-scenario.md) 2.5절의 코드를 위처럼 `dc.sh exec backend python manage.py shell -c "…"`에 넣어 쓴다.
+서버가 인터넷에 열려 있으므로 비밀번호는 다른 곳에서 쓰지 않는 긴 것으로 한다. 과제·복습 미리 만들기는 [`demo-scenario.md`](demo-scenario.md) 2.5절의 코드를 위처럼 `dc.sh exec backend python manage.py shell -c "…"`에 넣어 쓴다.
 
 ## 6. 발표 전 확인 (Windows PC의 브라우저)
 

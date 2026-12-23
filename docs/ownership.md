@@ -1,6 +1,6 @@
 # 소유권 (경로 → 담당, v2)
 
-A = 최재호(조장), B = 최기영. 기능 ID는 [`docs/spec/10-roles-schedule.md`](spec/10-roles-schedule.md), 공용 규칙 원천은 [`AGENTS.md`](https://github.com/ho0829-ui/pjt-fin/blob/main/AGENTS.md).
+A = 최재호(조장), B = 최기영. 기능 ID는 [`docs/spec/10-roles-schedule.md`](spec/10-roles-schedule.md), 공용 규칙 원천은 [`AGENTS.md`](../AGENTS.md).
 
 - 에이전트 세션의 수정 범위는 **작업 지시서의 [범위]**. [범위]가 없으면 세션을 연 사람의 담당 경로만 고친다.
 - 🔒 **공용 영역**은 A 소유. A의 작업 지시서가 [범위]로 명시할 때만 수정한다. 그 외에는 완료 보고·이슈·PR 설명에 변경 요청만 남긴다.
